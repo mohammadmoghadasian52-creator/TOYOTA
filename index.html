@@ -1,0 +1,444 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="معرفی خودروهای تویوتا">
+    <title>TOYOTA | DRIVE BEYOND</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- نوار بالایی -->
+<header class="header">
+    <div class="container nav-container">
+
+        <a href="#home" class="logo">
+            TOYOTA<span>.</span>
+        </a>
+
+        <nav class="nav" id="nav">
+            <a href="#home">خانه</a>
+            <a href="#models">خودروها</a>
+            <a href="#about">درباره ما</a>
+            <a href="#gallery">گالری</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="icon-btn" id="themeBtn" title="تغییر حالت">
+                ◐
+            </button>
+
+            <button class="icon-btn" id="settingsBtn" title="تنظیمات">
+                ⚙
+            </button>
+
+            <button class="menu-btn" id="menuBtn">☰</button>
+        </div>
+
+    </div>
+</header>
+
+<!-- صفحه اصلی -->
+<main>
+
+<section class="hero" id="home">
+
+    <div class="hero-image"></div>
+
+    <div class="container hero-content">
+
+        <span class="eyebrow">THE FUTURE OF DRIVING</span>
+
+        <h1>
+            فراتر از <span>رانندگی</span>
+        </h1>
+
+        <p>
+            قدرت، فناوری و طراحی در کنار هم.
+            دنیای خودروهای تویوتا را کشف کنید.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#models" class="btn primary-btn">
+                مشاهده خودروها
+            </a>
+
+            <a href="#about" class="btn outline-btn">
+                بیشتر بدانید
+            </a>
+        </div>
+
+        <div class="hero-info">
+            <div>
+                <strong>1937</strong>
+                <span>سال تأسیس</span>
+            </div>
+
+            <div>
+                <strong>GLOBAL</strong>
+                <span>برند جهانی</span>
+            </div>
+
+            <div>
+                <strong>QUALITY</strong>
+                <span>کیفیت و نوآوری</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- معرفی -->
+<section class="about section" id="about">
+
+    <div class="container about-grid">
+
+        <div class="about-text">
+            <span class="eyebrow">ABOUT TOYOTA</span>
+
+            <h2>مهندسی برای <span>آینده</span></h2>
+
+            <p>
+                تویوتا یکی از شناخته‌شده‌ترین خودروسازان جهان است.
+                این شرکت با تمرکز بر کیفیت، فناوری، ایمنی و نوآوری،
+                خودروهایی برای نیازهای مختلف طراحی و تولید می‌کند.
+            </p>
+
+            <a href="#models" class="text-link">
+                کشف خودروها ←
+            </a>
+        </div>
+
+        <div class="about-image">
+            <img src="car1.jpg" alt="Toyota">
+        </div>
+
+    </div>
+
+</section>
+
+<!-- خودروها -->
+<section class="models section" id="models">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">OUR COLLECTION</span>
+                <h2>خودروهای <span>تویوتا</span></h2>
+            </div>
+
+            <span class="model-count" id="modelCount">
+                ۴ خودرو
+            </span>
+        </div>
+
+        <!-- جستجو و فیلتر -->
+        <div class="filter-bar">
+
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="جستجوی خودرو..."
+            >
+
+            <select id="categoryFilter">
+                <option value="all">همه خودروها</option>
+                <option value="sedan">سدان</option>
+                <option value="suv">شاسی بلند</option>
+                <option value="pickup">پیکاپ</option>
+            </select>
+
+            <button class="filter-reset" id="resetFilter">
+                پاک کردن فیلتر
+            </button>
+
+        </div>
+
+        <!-- کارت خودروها -->
+        <div class="car-grid" id="carGrid">
+
+            <article class="car-card"
+                data-name="Camry"
+                data-category="sedan">
+
+                <div class="car-image">
+                    <img src="images/car1.jpg" alt="Toyota Camry">
+
+                    <button class="favorite-btn"
+                        aria-label="افزودن به علاقه‌مندی‌ها">
+                        ♡
+                    </button>
+
+                    <span class="car-type">SEDAN</span>
+                </div>
+
+                <div class="car-info">
+                    <span>TOYOTA</span>
+                    <h3>Camry</h3>
+                    <p>ترکیبی از راحتی، قدرت و طراحی مدرن</p>
+
+                    <button class="details-btn"
+                        data-car="Camry">
+                        مشاهده جزئیات ←
+                    </button>
+                </div>
+
+            </article>
+
+            <article class="car-card"
+                data-name="Land Cruiser"
+                data-category="suv">
+
+                <div class="car-image">
+                    <img src="car2.jpg" alt="Toyota Land Cruiser">
+
+                    <button class="favorite-btn"
+                        aria-label="افزودن به علاقه‌مندی‌ها">
+                        ♡
+                    </button>
+
+                    <span class="car-type">SUV</span>
+                </div>
+
+                <div class="car-info">
+                    <span>TOYOTA</span>
+                    <h3>Land Cruiser</h3>
+                    <p>قدرت و توانایی برای مسیرهای دشوار</p>
+
+                    <button class="details-btn"
+                        data-car="Land Cruiser">
+                        مشاهده جزئیات ←
+                    </button>
+                </div>
+
+            </article>
+
+            <article class="car-card"
+                data-name="Supra"
+                data-category="sedan">
+
+                <div class="car-image">
+                    <img src="car3.jpg" alt="Toyota Supra">
+
+                    <button class="favorite-btn"
+                        aria-label="افزودن به علاقه‌مندی‌ها">
+                        ♡
+                    </button>
+
+                    <span class="car-type">SPORT</span>
+                </div>
+
+                <div class="car-info">
+                    <span>TOYOTA</span>
+                    <h3>Supra</h3>
+                    <p>طراحی اسپرت با شخصیت متفاوت</p>
+
+                    <button class="details-btn"
+                        data-car="Supra">
+                        مشاهده جزئیات ←
+                    </button>
+                </div>
+
+            </article>
+
+            <article class="car-card"
+                data-name="Hilux"
+                data-category="pickup">
+
+                <div class="car-image">
+                    <img src="car4.jpg" alt="Toyota Hilux">
+
+                    <button class="favorite-btn"
+                        aria-label="افزودن به علاقه‌مندی‌ها">
+                        ♡
+                    </button>
+
+                    <span class="car-type">PICKUP</span>
+                </div>
+
+                <div class="car-info">
+                    <span>TOYOTA</span>
+                    <h3>Hilux</h3>
+                    <p>دوام و کاربردپذیری در شرایط مختلف</p>
+
+                    <button class="details-btn"
+                        data-car="Hilux">
+                        مشاهده جزئیات ←
+                    </button>
+                </div>
+
+            </article>
+
+        </div>
+
+        <p class="empty-message" id="emptyMessage">
+            خودرویی با این مشخصات پیدا نشد.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- آمار -->
+<section class="stats-section">
+    <div class="container stats-grid">
+
+        <div>
+            <strong>1937</strong>
+            <span>تاریخ تأسیس</span>
+        </div>
+
+        <div>
+            <strong>100+</strong>
+            <span>بازارهای جهانی</span>
+        </div>
+
+        <div>
+            <strong>HYBRID</strong>
+            <span>فناوری پیشرفته</span>
+        </div>
+
+        <div>
+            <strong>QUALITY</strong>
+            <span>استاندارد کیفیت</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- گالری -->
+<section class="gallery section" id="gallery">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">VISUAL EXPERIENCE</span>
+                <h2>گالری <span>تصاویر</span></h2>
+            </div>
+        </div>
+
+        <div class="gallery-grid">
+
+            <img src="images/gallery1.jpg"
+                alt="Toyota Gallery" class="gallery-img">
+
+            <img src="images/gallery2.jpg"
+                alt="Toyota Gallery" class="gallery-img">
+
+            <img src="images/gallery3.jpg"
+                alt="Toyota Gallery" class="gallery-img">
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- فوتر -->
+<footer class="footer">
+
+    <div class="container footer-content">
+
+        <a href="#home" class="logo">
+            TOYOTA<span>.</span>
+        </a>
+
+        <p>
+            طراحی شده برای علاقه‌مندان به دنیای خودرو
+        </p>
+
+        <span>© 2026 Toyota Website</span>
+
+    </div>
+
+</footer>
+
+<!-- پنل تنظیمات -->
+<div class="overlay" id="overlay"></div>
+
+<aside class="settings-panel" id="settingsPanel">
+
+    <div class="panel-heading">
+        <h3>تنظیمات سایت</h3>
+        <button id="closeSettings">✕</button>
+    </div>
+
+    <div class="setting-item">
+        <h4>حالت نمایش</h4>
+
+        <div class="setting-buttons">
+            <button data-theme="light">روشن</button>
+            <button data-theme="dark">تاریک</button>
+        </div>
+    </div>
+
+    <div class="setting-item">
+        <h4>رنگ اصلی سایت</h4>
+
+        <div class="color-options">
+            <button data-color="#e82127" style="--color:#e82127"></button>
+            <button data-color="#2563eb" style="--color:#2563eb"></button>
+            <button data-color="#16a34a" style="--color:#16a34a"></button>
+            <button data-color="#a855f7" style="--color:#a855f7"></button>
+        </div>
+    </div>
+
+    <div class="setting-item">
+        <h4>اندازه نوشته‌ها</h4>
+
+        <input type="range"
+            id="fontSize"
+            min="14"
+            max="20"
+            value="16">
+
+        <span id="fontValue">16px</span>
+    </div>
+
+    <button class="reset-settings" id="resetSettings">
+        بازنشانی تنظیمات
+    </button>
+
+</aside>
+
+<!-- پنجره جزئیات خودرو -->
+<div class="modal" id="carModal">
+
+    <div class="modal-content">
+
+        <button class="modal-close" id="closeModal">✕</button>
+
+        <span class="eyebrow">TOYOTA COLLECTION</span>
+
+        <h2 id="modalTitle">Toyota</h2>
+
+        <p id="modalDescription"></p>
+
+        <button class="btn primary-btn" id="modalCloseBtn">
+            بستن
+        </button>
+
+    </div>
+
+</div>
+
+<!-- نمایش بزرگ تصاویر -->
+<div class="image-viewer" id="imageViewer">
+    <button id="closeViewer">✕</button>
+    <img id="viewerImage" src="" alt="نمایش تصویر">
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
